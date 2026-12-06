@@ -13,6 +13,13 @@ was introduced in 0.3.1; the GitHub Releases for those tags remain the original 
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-06
+
+### Changed
+
+- References to reusable workflows, container images, Renovate presets and the GitHub API name the renamed organisation `lufox-digital`.
+- The company name in licence files, copyright and SPDX lines, package metadata and the README is now Lufox Digital GmbH (formerly Netresearch DTT GmbH), with links to <https://www.lufox.de/>. Package names and repository URLs are unchanged.
+
 ## [1.1.1] - 2026-11-12
 
 ### Added
@@ -183,7 +190,8 @@ what makes the state destructive rather than merely confusing.
 - Netresearch governance ruleset: security and PR-quality workflows,
   `ARCHITECTURE.md`, split MIT + CC-BY-SA-4.0 licensing.
 
-[Unreleased]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.0.0...v1.0.1
