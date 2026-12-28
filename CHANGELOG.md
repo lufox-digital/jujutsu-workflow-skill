@@ -190,16 +190,16 @@ what makes the state destructive rather than merely confusing.
 - Netresearch governance ruleset: security and PR-quality workflows,
   `ARCHITECTURE.md`, split MIT + CC-BY-SA-4.0 licensing.
 
-[Unreleased]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.1.2...HEAD
-[1.1.2]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.1.1...v1.1.2
-[1.1.1]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.1.0...v1.1.1
-[1.1.0]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.0.1...v1.1.0
-[1.0.1]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v0.3.4...v1.0.0
-[0.3.4]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v0.3.3...v0.3.4
-[0.3.3]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v0.3.2...v0.3.3
-[0.3.2]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v0.3.1...v0.3.2
-[0.3.1]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v0.3.0...v0.3.1
-[0.3.0]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/netresearch/jujutsu-workflow-skill/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/netresearch/jujutsu-workflow-skill/releases/tag/v0.1.0
+[Unreleased]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v1.1.1...v1.1.2
+[1.1.1]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v1.1.0...v1.1.1
+[1.1.0]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v1.0.1...v1.1.0
+[1.0.1]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v0.3.4...v1.0.0
+[0.3.4]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v0.3.3...v0.3.4
+[0.3.3]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v0.3.2...v0.3.3
+[0.3.2]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v0.3.1...v0.3.2
+[0.3.1]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v0.3.0...v0.3.1
+[0.3.0]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/lufox-digital/jujutsu-workflow-skill/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/lufox-digital/jujutsu-workflow-skill/releases/tag/v0.1.0
